@@ -30,21 +30,76 @@
 <section style="max-width: 1280px; margin: 0 auto; padding: 56px 32px 56px; display: flex; flex-direction: column; gap: 20px">
 <p style="font-size: 14px; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: var(--accent)">The Lab</p>
 <h1 style="font-size: 76px; line-height: 1; letter-spacing: -0.03em; max-width: 900px">Everything we are building.</h1>
-<p style="font-size: 19px; line-height: 1.55; color: var(--muted); max-width: 620px">A few secrets we are not ready to show yet. Finished pieces and prototypes land here as they happen.</p>
+<p style="font-size: 19px; line-height: 1.55; color: var(--muted); max-width: 620px">Our first big project is out in the open. A few others are still secret. Finished pieces and prototypes land here as they happen.</p>
+</section>
+<section id="lamp-project" data-lamp-root style="max-width: 1280px; margin: 0 auto; padding: 0 32px 72px; display: flex; flex-direction: column; gap: 32px">
+<div class="lp-grid">
+<div style="display: flex; flex-direction: column; gap: 18px">
+<p style="font-size: 13px; font-weight: 600; color: var(--accent)">● In the lab · Project 01</p>
+<h2 style="font-size: 52px; letter-spacing: -0.02em; line-height: 1.02">The Lamp Project</h2>
+<p style="font-family: 'Space Grotesk', sans-serif; font-size: 26px; line-height: 1.25">10 everyday things.<br>10 lamps.</p>
+<p style="font-size: 17px; line-height: 1.6; color: var(--muted)">We are taking ten ordinary things from around the house and turning each one into a lamp. Every lamp is designed from scratch and 3D printed right here in the lab, and each one gets its own episode.</p>
+<p style="font-size: 15px; line-height: 1.6; color: var(--faint)">Which ten things? That stays a secret until each episode drops.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 12px; margin-top: 6px">
+<a target="_blank" rel="noopener" href="https://www.instagram.com/tincanlabs/reel/Dgz6biIJxAm/" style="padding: 15px 24px; border-radius: 999px; background: linear-gradient(135deg, #F0A04B, #C4561D); color: #121212; font-weight: 600">Watch Episode 0 ↗</a>
+<a target="_blank" rel="noopener" href="https://instagram.com/tincanlabs" style="padding: 14px 23px; border-radius: 999px; border: 1.5px solid var(--border); font-weight: 600">Follow along</a>
+</div>
+</div>
+<div class="lamp" data-lamp="full">
+<canvas tabindex="0" aria-label="Interactive 3D tin can that turns into a lamp. Drag or use the arrow keys to spin it. Press Enter to switch the light."></canvas>
+<div class="lamp-fb" aria-hidden="true"></div>
+<p class="lamp-tag">TRY IT · DRAG TO SPIN · TAP TO SWITCH ON</p>
+<div class="lamp-ctrl">
+<button type="button" class="lamp-btn" data-act="morph">Turn it into a lamp</button>
+<button type="button" class="lamp-btn" data-act="light" aria-pressed="false">Light off</button>
+<label class="lamp-warm">Warmth <input type="range" min="2200" max="6500" step="100" value="2700" data-act="warm" aria-label="Light warmth"> <output data-warm-out>2700 K, cosy</output></label>
+</div>
+</div>
+</div>
+<div style="display: flex; flex-direction: column; gap: 14px">
+<div style="display: flex; flex-wrap: wrap; gap: 12px; justify-content: space-between; align-items: baseline">
+<h3 style="font-size: 24px">The ten lamps</h3>
+<p style="font-size: 14px; font-weight: 600; color: var(--accent)">0 of 10 revealed</p>
+</div>
+<div class="lp-slots">
+<button type="button" class="slot" data-slot="0" aria-pressed="false" aria-label="Lamp 01, not revealed yet. Try a made-up shape"><span>01</span><b>?</b></button>
+<button type="button" class="slot" data-slot="1" aria-pressed="false" aria-label="Lamp 02, not revealed yet. Try a made-up shape"><span>02</span><b>?</b></button>
+<button type="button" class="slot" data-slot="2" aria-pressed="false" aria-label="Lamp 03, not revealed yet. Try a made-up shape"><span>03</span><b>?</b></button>
+<button type="button" class="slot" data-slot="3" aria-pressed="false" aria-label="Lamp 04, not revealed yet. Try a made-up shape"><span>04</span><b>?</b></button>
+<button type="button" class="slot" data-slot="4" aria-pressed="false" aria-label="Lamp 05, not revealed yet. Try a made-up shape"><span>05</span><b>?</b></button>
+<button type="button" class="slot" data-slot="5" aria-pressed="false" aria-label="Lamp 06, not revealed yet. Try a made-up shape"><span>06</span><b>?</b></button>
+<button type="button" class="slot" data-slot="6" aria-pressed="false" aria-label="Lamp 07, not revealed yet. Try a made-up shape"><span>07</span><b>?</b></button>
+<button type="button" class="slot" data-slot="7" aria-pressed="false" aria-label="Lamp 08, not revealed yet. Try a made-up shape"><span>08</span><b>?</b></button>
+<button type="button" class="slot" data-slot="8" aria-pressed="false" aria-label="Lamp 09, not revealed yet. Try a made-up shape"><span>09</span><b>?</b></button>
+<button type="button" class="slot" data-slot="9" aria-pressed="false" aria-label="Lamp 10, not revealed yet. Try a made-up shape"><span>10</span><b>?</b></button>
+</div>
+<p style="font-size: 14px; line-height: 1.5; color: var(--faint)">Tap a number to play with a made-up shape. The real lamps stay under wraps until their episode is out.</p>
+</div>
+<div style="display: flex; flex-direction: column">
+<h3 style="font-size: 24px; padding-bottom: 8px">Episodes</h3>
+<div class="lp-ep">
+<div style="display: flex; flex-direction: column; gap: 4px"><p style="font-size: 13px; font-weight: 600; color: var(--done)">● Out now</p><p style="font-size: 18px; font-weight: 600">Episode 0: Introducing The Lamp Project</p></div>
+<a target="_blank" rel="noopener" href="https://www.instagram.com/tincanlabs/reel/Dgz6biIJxAm/" style="font-weight: 600; color: var(--accent)">Watch on Instagram ↗</a>
+</div>
+<div class="lp-ep" style="border-bottom: 1px solid var(--line)">
+<div style="display: flex; flex-direction: column; gap: 4px"><p style="font-size: 13px; font-weight: 600; color: var(--faint)">● Coming soon</p><p style="font-size: 18px; font-weight: 600">Episodes 1 to 10: one lamp each</p></div>
+<a target="_blank" rel="noopener" href="https://instagram.com/tincanlabs" style="font-weight: 600; color: var(--accent)">Follow @tincanlabs ↗</a>
+</div>
+</div>
+<div style="background: var(--card); border-radius: 24px; padding: 28px; display: flex; flex-wrap: wrap; gap: 20px; align-items: center; justify-content: space-between">
+<div style="flex: 1 1 320px; display: flex; flex-direction: column; gap: 6px">
+<h3 style="font-size: 24px">Which everyday thing should become a lamp next?</h3>
+<p style="font-size: 15px; line-height: 1.5; color: var(--muted)">Send us your idea. The oddest ones are our favourites.</p>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 12px">
+<a target="_blank" rel="noopener" href="https://wa.me/919219112417?text=Hi%20TinCan%20Labs%2C%20here%27s%20an%20everyday%20thing%20that%20should%20become%20a%20lamp%3A%20" style="padding: 14px 22px; border-radius: 999px; background: var(--fg); color: var(--bg); font-weight: 600">Suggest on WhatsApp</a>
+<a target="_blank" rel="noopener" href="https://ig.me/m/tincanlabs" style="padding: 13px 21px; border-radius: 999px; border: 1.5px solid var(--border); font-weight: 600">Suggest on Instagram</a>
+</div>
+</div>
 </section>
 <section style="max-width: 1280px; margin: 0 auto; padding: 0 32px 72px; display: flex; flex-direction: column; gap: 28px">
+<h3 style="font-size: 24px">Also in the lab</h3>
 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px">
-<div style="background: var(--card); border-radius: 24px; padding: 16px; display: flex; flex-direction: column; gap: 14px">
-<div style="height: 260px; border-radius: 16px; background: #0B0B0B; overflow: hidden; position: relative; display: flex; align-items: center; justify-content: center">
-<img src="assets/symbol.svg" alt="" aria-hidden="true" style="width: 170px; filter: blur(16px) hue-rotate(0deg)">
-<p style="position: absolute; top: 16px; left: 18px; font-family: 'Space Grotesk', sans-serif; font-size: 12px; letter-spacing: 0.16em; color: #F0A04B">PROJECT 01 · CLASSIFIED</p>
-</div>
-<div style="padding: 4px 8px 10px; display: flex; flex-direction: column; gap: 8px">
-<p style="font-size: 13px; font-weight: 600; color: var(--accent)">● In the lab</p>
-<h3 style="font-size: 24px">Something that glows</h3>
-<p style="font-size: 15px; line-height: 1.5; color: var(--muted)">That is all we can say for now.</p>
-</div>
-</div>
 <div style="background: var(--card); border-radius: 24px; padding: 16px; display: flex; flex-direction: column; gap: 14px">
 <div style="height: 260px; border-radius: 16px; background: #0B0B0B; overflow: hidden; position: relative; display: flex; align-items: center; justify-content: center">
 <img src="assets/symbol.svg" alt="" aria-hidden="true" style="width: 170px; filter: blur(16px) hue-rotate(-40deg)">
@@ -98,5 +153,6 @@
 </a>
 </main>
 <script src="assets/site.js"></script>
+<script src="assets/lamp.js" defer></script>
 </body>
 </html>
